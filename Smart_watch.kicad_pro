@@ -443,8 +443,24 @@
       "Breakout_boards"
     ],
     [
+      "3ab86441-ffbd-4d5f-bb0f-5fff2632219e",
+      "IMU"
+    ],
+    [
       "abc55799-5433-4f0c-aa91-5ea0cca95951",
       ""
+    ],
+    [
+      "62b2665b-ba35-474d-8d08-ba13ba6d2e5e",
+      "IR_transmitter"
+    ],
+    [
+      "c148caf8-3f31-4308-92fe-3836d72c9906",
+      "LCD_Screen"
+    ],
+    [
+      "30527bc1-7c26-4374-a118-cac0ee247183",
+      "thermostat"
     ]
   ],
   "text_variables": {},

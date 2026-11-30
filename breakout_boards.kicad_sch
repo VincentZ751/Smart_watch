@@ -5,255 +5,6 @@
 	(uuid "2e0d05d3-39f5-4663-abdd-ef6236f5e929")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Amplifier_Buffer:BUF602xD"
-			(pin_names
-				(offset 0.127)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 6.35 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "BUF602xD"
-				(at 7.62 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/buf602.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "High-Speed, 1000 MHz, Closed-Loop Buffer, SOIC-8"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "buffer amplifier"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "BUF602xD_0_1"
-				(polyline
-					(pts
-						(xy 5.08 0) (xy -5.08 5.08) (xy -5.08 -5.08) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "BUF602xD_1_1"
-				(pin power_in line
-					(at -2.54 7.62 270)
-					(length 3.81)
-					(name "V+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at -5.08 5.08 0)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 -7.62 90)
-					(length 3.81)
-					(name "V-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 0 -7.62 90)
-					(length 5.08)
-					(name "VREF"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at -5.08 -2.54 0)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -1694,6 +1445,226 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "watch_other_symbols:Arduino_ST7789"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 21.59 16.256 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Arduino_ST7789_0_1"
+				(rectangle
+					(start 0 15.24)
+					(end 21.59 0)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Arduino_ST7789_1_1"
+				(pin input line
+					(at 1.27 17.78 270)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 3.81 17.78 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 6.35 17.78 270)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 8.89 17.78 270)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 11.43 17.78 270)
+					(length 2.54)
+					(name "RES"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 13.97 17.78 270)
+					(length 2.54)
+					(name "CS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 16.51 17.78 270)
+					(length 2.54)
+					(name "DC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 19.05 17.78 270)
+					(length 2.54)
+					(name "BLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "watch_other_symbols:BNO055_board"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2170,208 +2141,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "watch_other_symbols:ST7789"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "LCD"
-				(at 7.366 18.796 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "ST7789_0_1"
-				(rectangle
-					(start 0 17.78)
-					(end 8.89 0)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "ST7789_1_1"
-				(pin input line
-					(at -2.54 16.51 0)
-					(length 2.54)
-					(name "BL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 13.97 0)
-					(length 2.54)
-					(name "DC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 11.43 0)
-					(length 2.54)
-					(name "CS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 8.89 0)
-					(length 2.54)
-					(name "DA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 6.35 0)
-					(length 2.54)
-					(name "CL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 3.81 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -2.54 1.27 0)
-					(length 2.54)
-					(name "V+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(junction
 		(at 57.15 134.62)
@@ -2451,6 +2220,26 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 106.68) (xy 129.54 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ba9583f-6d84-4d16-bf66-3cbbfe3da404")
+	)
+	(wire
+		(pts
+			(xy 121.92 105.41) (xy 121.92 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d2d897a-dc9d-4acc-885b-8b0fe15d90a7")
+	)
+	(wire
+		(pts
 			(xy 69.85 119.38) (xy 72.39 119.38)
 		)
 		(stroke
@@ -2501,7 +2290,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 107.95) (xy 124.46 107.95)
+			(xy 125.73 111.76) (xy 129.54 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2521,7 +2310,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 110.49) (xy 124.46 110.49)
+			(xy 125.73 116.84) (xy 129.54 116.84)
 		)
 		(stroke
 			(width 0)
@@ -2561,7 +2350,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 97.79) (xy 124.46 97.79)
+			(xy 129.54 99.06) (xy 125.73 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2591,7 +2380,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 102.87) (xy 124.46 102.87)
+			(xy 129.54 104.14) (xy 125.73 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2661,7 +2450,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 100.33) (xy 124.46 100.33)
+			(xy 129.54 101.6) (xy 125.73 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2711,7 +2500,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 113.03) (xy 124.46 113.03)
+			(xy 121.92 114.3) (xy 129.54 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2771,13 +2560,23 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 113.03) (xy 118.11 110.49)
+			(xy 125.73 118.11) (xy 125.73 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c6f43ff2-9dba-4c74-ad10-21f48822303c")
+	)
+	(wire
+		(pts
+			(xy 104.14 95.25) (xy 107.95 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdc6ecd5-dad9-43b2-9f84-2ab32787ae8d")
 	)
 	(wire
 		(pts
@@ -2851,7 +2650,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 105.41) (xy 124.46 105.41)
+			(xy 125.73 109.22) (xy 129.54 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2950,12 +2749,12 @@
 		(uuid "2dca59a9-60e8-4f5a-b164-3898201794cb")
 	)
 	(label "IO0"
-		(at 120.65 97.79 0)
+		(at 129.54 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "3f2b8758-2d69-4e5a-908f-bb4e7038b703")
 	)
@@ -2968,6 +2767,16 @@
 			(justify right bottom)
 		)
 		(uuid "490ae6a5-33b7-4064-a5e4-cbc134c8e518")
+	)
+	(label "IO8"
+		(at 107.95 95.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4a69a1bd-6791-4162-a08e-f2bebd78342d")
 	)
 	(label "IRout"
 		(at 119.38 92.71 0)
@@ -3040,12 +2849,12 @@
 		(uuid "925c40b1-75bb-4803-a735-be0556fa83b5")
 	)
 	(label "IO7"
-		(at 120.65 102.87 0)
+		(at 129.54 104.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "92cc4d15-6bcf-45b7-99f4-482c8ffe8aae")
 	)
@@ -3060,12 +2869,12 @@
 		(uuid "96ae8d22-7166-4dd1-9b7f-23928cec1602")
 	)
 	(label "IO6"
-		(at 120.65 100.33 0)
+		(at 129.54 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "98594cea-133c-4e74-87e6-4757daf414c7")
 	)
@@ -3090,7 +2899,7 @@
 		(uuid "a6f4d302-d027-488a-8a89-cfd470af4af1")
 	)
 	(label "SCK"
-		(at 120.65 107.95 0)
+		(at 125.73 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3140,7 +2949,7 @@
 		(uuid "c1e36eab-3df0-44e9-bd99-2afed04d040e")
 	)
 	(label "MOSI"
-		(at 120.65 105.41 0)
+		(at 125.73 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3191,7 +3000,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 118.11 113.03 0)
+		(at 125.73 118.11 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3203,7 +3012,7 @@
 		(fields_autoplaced yes)
 		(uuid "00c9b4ed-4f19-48f4-942f-3feda2564fd7")
 		(property "Reference" "#PWR011"
-			(at 118.11 119.38 0)
+			(at 125.73 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3214,7 +3023,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 118.11 118.11 0)
+			(at 125.73 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3225,7 +3034,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 118.11 113.03 0)
+			(at 125.73 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3236,7 +3045,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 118.11 113.03 0)
+			(at 125.73 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3247,7 +3056,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 118.11 113.03 0)
+			(at 125.73 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4576,104 +4385,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Buffer:BUF602xD")
-		(at 168.91 96.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a15a3e37-4bf4-464d-8689-fa289496d7bc")
-		(property "Reference" "U5"
-			(at 180.34 90.0998 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BUF602xD"
-			(at 180.34 92.6398 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 168.91 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/buf602.pdf"
-			(at 168.91 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "High-Speed, 1000 MHz, Closed-Loop Buffer, SOIC-8"
-			(at 168.91 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "91942470-3a4c-4f63-beea-c6c448a3faee")
-		)
-		(pin "5"
-			(uuid "471ab527-045c-4dfc-9349-83fa022b9134")
-		)
-		(pin "7"
-			(uuid "ea7c26b5-fdba-4bcd-8020-4ed710e22d56")
-		)
-		(pin "6"
-			(uuid "c578d52a-cb1c-494e-9394-e2cdfbca9d41")
-		)
-		(pin "8"
-			(uuid "e4bbdad5-12b5-4171-afc3-36726acd8337")
-		)
-		(pin "2"
-			(uuid "17126a05-24b0-466c-bcf7-b7e1893b633c")
-		)
-		(pin "1"
-			(uuid "f12bc2d5-1d6b-471d-99c6-7b246f746e47")
-		)
-		(pin "4"
-			(uuid "05af74fd-3b1b-4488-a8c7-81186a5e2887")
-		)
-		(instances
-			(project "Smart_watch"
-				(path "/885604c5-a615-4a4a-a916-c5baf4041e40"
-					(reference "U5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 58.42 100.33 180)
 		(unit 1)
@@ -4755,6 +4466,90 @@
 			(project "Smart_watch"
 				(path "/885604c5-a615-4a4a-a916-c5baf4041e40"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 121.92 105.41 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "afda9b86-d093-4c1c-b53d-c8174c7b5fb0")
+		(property "Reference" "#PWR021"
+			(at 121.92 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 121.92 101.346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 121.92 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c295553f-ae33-4d71-b64a-32968c08dce4")
+		)
+		(instances
+			(project "breakout_boards"
+				(path "/2e0d05d3-39f5-4663-abdd-ef6236f5e929"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+			(project "Smart_watch"
+				(path "/885604c5-a615-4a4a-a916-c5baf4041e40"
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -5088,6 +4883,111 @@
 			(project "Smart_watch"
 				(path "/885604c5-a615-4a4a-a916-c5baf4041e40"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "watch_other_symbols:Arduino_ST7789")
+		(at 147.32 118.11 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c6fa1ca0-d6ed-4305-a45d-450dec96ac2f")
+		(property "Reference" "U1"
+			(at 148.59 107.3149 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 147.32 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "4be5ab06-9da3-4e0e-8bcb-c286a907e12a")
+		)
+		(pin ""
+			(uuid "cc8d5325-8b65-4e62-84e9-87e2b8d66631")
+		)
+		(pin ""
+			(uuid "f4b8a937-d0fe-49b5-8759-888853254b5e")
+		)
+		(pin ""
+			(uuid "4b21c58a-03da-497d-8c3d-4396f991e628")
+		)
+		(pin ""
+			(uuid "284845f2-57be-4eb3-a18b-f9fb763d1ccd")
+		)
+		(pin ""
+			(uuid "8a4430ab-e9a1-4a06-9d2a-0f3b4a1a6c40")
+		)
+		(pin ""
+			(uuid "d1ad76bd-a9b4-4530-890e-9f6ef08a5a89")
+		)
+		(pin ""
+			(uuid "4f15cf57-2cd2-4df9-b484-c5e5540e97cc")
+		)
+		(instances
+			(project "breakout_boards"
+				(path "/2e0d05d3-39f5-4663-abdd-ef6236f5e929"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+			(project "Smart_watch"
+				(path "/885604c5-a615-4a4a-a916-c5baf4041e40"
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -5433,7 +5333,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 120.65 113.03 0)
+		(at 121.92 114.3 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -5444,7 +5344,7 @@
 		(dnp no)
 		(uuid "e942c33f-1dda-48d0-9395-c1c5e33a08ae")
 		(property "Reference" "#PWR012"
-			(at 120.65 109.22 0)
+			(at 121.92 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5455,7 +5355,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 120.65 117.094 0)
+			(at 121.92 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5465,7 +5365,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 113.03 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5476,7 +5376,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 113.03 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5487,7 +5387,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 120.65 113.03 0)
+			(at 121.92 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5510,107 +5410,6 @@
 			(project "Smart_watch"
 				(path "/885604c5-a615-4a4a-a916-c5baf4041e40"
 					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "watch_other_symbols:ST7789")
-		(at 127 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ee8c44f9-7ed0-4a1c-9b04-a9405e2c6c15")
-		(property "Reference" "LCD1"
-			(at 131.318 95.504 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" ""
-			(at 127 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 127 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 127 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 127 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin ""
-			(uuid "8b4fcd24-d8bf-4a19-b856-1dea99519bed")
-		)
-		(pin ""
-			(uuid "9b674b09-6a6e-4105-99f0-bda4249c1ae6")
-		)
-		(pin ""
-			(uuid "0a1dffe2-88bf-4f77-b2bb-716700a94bc3")
-		)
-		(pin ""
-			(uuid "adfffb22-a376-45d2-a761-d4f43de5a286")
-		)
-		(pin ""
-			(uuid "76f4d4ac-c9e0-48ab-8b30-938d5060cf4a")
-		)
-		(pin ""
-			(uuid "6bf7a012-9648-47d1-a118-07049a6c26ec")
-		)
-		(pin ""
-			(uuid "a8055fa3-20f9-4bbb-8dcf-c080e8990789")
-		)
-		(instances
-			(project "breakout_boards"
-				(path "/2e0d05d3-39f5-4663-abdd-ef6236f5e929"
-					(reference "LCD1")
-					(unit 1)
-				)
-			)
-			(project "Smart_watch"
-				(path "/885604c5-a615-4a4a-a916-c5baf4041e40"
-					(reference "LCD1")
 					(unit 1)
 				)
 			)

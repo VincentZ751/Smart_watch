@@ -1,0 +1,8 @@
+# ESP32-C6 4 MB flash layout (Adafruit Feather ESP32-C6 / ESP32-C6-MINI-1)
+# nvs + phy_init are at the SAME offsets as the old default single-app table,
+# so saved IR slots and BLE bonds survive the switch.
+# Name,   Type, SubType, Offset,   Size
+nvs,      data, nvs,     0x9000,   0x6000,
+phy_init, data, phy,     0xf000,   0x1000,
+factory,  app,  factory, 0x10000,  0x300000,
+# 0x310000 - 0x3FFFFF (960 KB) left free for a future storage partition (images/fonts/logs)
