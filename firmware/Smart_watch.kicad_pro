@@ -434,7 +434,7 @@
         "uuid": "885604c5-a615-4a4a-a916-c5baf4041e40"
       }
     ],
-    "used_designators": "R1-2,R5-15,#FLG1-7,J1-3,D1,#PWR1-12,#PWR20,#PWR22-60,U1-8,Y1,LCD1,C1-10,SW4-7,TP1-2,JP1,TH1",
+    "used_designators": "R1-2,R5-16,#FLG1-7,J1-3,D1,#PWR1-12,#PWR20,#PWR22-68,U1-9,Y1,LCD1,C1-13,SW4-7,TP1-2,JP1,TH1",
     "variants": []
   },
   "sheets": [
@@ -444,7 +444,7 @@
     ],
     [
       "3ab86441-ffbd-4d5f-bb0f-5fff2632219e",
-      "IMU"
+      "Accelerometer"
     ],
     [
       "abc55799-5433-4f0c-aa91-5ea0cca95951",
