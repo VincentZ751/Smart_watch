@@ -434,7 +434,7 @@
         "uuid": "885604c5-a615-4a4a-a916-c5baf4041e40"
       }
     ],
-    "used_designators": "R1-2,R5-10,#FLG1-4,J1,D1,#PWR1-12,#PWR20,#PWR22-33,U1-5,LCD1,C1-6,SW4-7",
+    "used_designators": "R1-2,R5-15,#FLG1-7,J1-3,D1,#PWR1-12,#PWR20,#PWR22-60,U1-8,Y1,LCD1,C1-10,SW4-7,TP1-2,JP1,TH1",
     "variants": []
   },
   "sheets": [
@@ -459,8 +459,8 @@
       "LCD_Screen"
     ],
     [
-      "30527bc1-7c26-4374-a118-cac0ee247183",
-      "thermostat"
+      "de2eec56-8bfb-4e2c-af45-f3fe3bf94745",
+      "Power"
     ]
   ],
   "text_variables": {},
