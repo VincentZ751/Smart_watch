@@ -3753,7 +3753,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 82.55) (xy 217.17 82.55)
+			(xy 208.28 81.28) (xy 217.17 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4073,7 +4073,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 52.07) (xy 217.17 52.07)
+			(xy 208.28 50.8) (xy 217.17 50.8)
 		)
 		(stroke
 			(width 0)
@@ -4533,7 +4533,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 82.55) (xy 267.97 82.55)
+			(xy 257.81 83.82) (xy 267.97 83.82)
 		)
 		(stroke
 			(width 0)
@@ -4874,7 +4874,7 @@
 		(uuid "69716099-5429-4754-bd87-51742c6ee6be")
 	)
 	(label "ACC_INT1"
-		(at 267.97 82.55 180)
+		(at 267.97 83.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4985,7 +4985,7 @@
 		(uuid "bf384822-fff7-4050-ba54-6ebbb09de025")
 	)
 	(label "I2C_SCL"
-		(at 208.28 52.07 0)
+		(at 208.28 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5016,7 +5016,7 @@
 		(uuid "deb2ce01-984b-448c-826e-49c8b5eee757")
 	)
 	(label "I2C_SCL"
-		(at 208.28 82.55 0)
+		(at 208.28 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8992,7 +8992,7 @@
 		)
 	)
 	(sheet
-		(at 217.17 78.74)
+		(at 217.17 77.47)
 		(size 40.64 24.13)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9008,7 +9008,7 @@
 		)
 		(uuid "3ab86441-ffbd-4d5f-bb0f-5fff2632219e")
 		(property "Sheetname" "Accelerometer"
-			(at 217.17 78.0284 0)
+			(at 217.17 76.7584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9019,7 +9019,7 @@
 			)
 		)
 		(property "Sheetfile" "Accelerometer.kicad_sch"
-			(at 217.17 103.4546 0)
+			(at 217.17 102.1846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9030,7 +9030,7 @@
 			)
 		)
 		(property "Field2" ""
-			(at 217.17 78.74 0)
+			(at 217.17 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9041,7 +9041,7 @@
 			)
 		)
 		(pin "I2C_SCL" bidirectional
-			(at 217.17 82.55 180)
+			(at 217.17 81.28 180)
 			(uuid "2f2944d3-c1f9-4155-8a44-6b5e45c3b8db")
 			(effects
 				(font
@@ -9079,7 +9079,7 @@
 		)
 	)
 	(sheet
-		(at 223.52 132.08)
+		(at 191.77 147.32)
 		(size 12.7 5.08)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9095,7 +9095,7 @@
 		)
 		(uuid "62b2665b-ba35-474d-8d08-ba13ba6d2e5e")
 		(property "Sheetname" "IR_transmitter"
-			(at 223.52 131.3684 0)
+			(at 191.77 146.6084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9106,7 +9106,7 @@
 			)
 		)
 		(property "Sheetfile" "IR_transmitter.kicad_sch"
-			(at 223.52 137.7446 0)
+			(at 191.77 152.9846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9125,8 +9125,8 @@
 		)
 	)
 	(sheet
-		(at 229.87 154.94)
-		(size 12.7 3.81)
+		(at 217.17 111.76)
+		(size 40.64 22.86)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -9141,7 +9141,7 @@
 		)
 		(uuid "c148caf8-3f31-4308-92fe-3836d72c9906")
 		(property "Sheetname" "LCD_Screen"
-			(at 229.87 154.2284 0)
+			(at 217.17 111.0484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9152,7 +9152,7 @@
 			)
 		)
 		(property "Sheetfile" "LCD_Screen.kicad_sch"
-			(at 229.87 159.3346 0)
+			(at 217.17 135.2046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9163,7 +9163,7 @@
 			)
 		)
 		(property "Field2" ""
-			(at 229.87 154.94 0)
+			(at 217.17 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9171,6 +9171,56 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(pin "BL_PWM" input
+			(at 217.17 115.57 180)
+			(uuid "25f6c8ca-da7b-4ed4-ac68-c82c29d29989")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_CS" input
+			(at 217.17 119.38 180)
+			(uuid "3fea7cf0-52c2-476b-a8fb-0f4b6e7c9022")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_DC" input
+			(at 217.17 123.19 180)
+			(uuid "4413c312-ac19-48a3-940f-92a0c8ed1563")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_MOSI" input
+			(at 217.17 127 180)
+			(uuid "f73371ee-a85a-4257-9ebb-5576bc13949f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LCD_SCK" input
+			(at 217.17 130.81 180)
+			(uuid "c451e322-b485-4c2f-8284-17636cb1f20b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -9231,7 +9281,7 @@
 			)
 		)
 		(pin "I2C_SCL" bidirectional
-			(at 217.17 52.07 180)
+			(at 217.17 50.8 180)
 			(uuid "715a3b7a-662c-4e50-bc75-155b63bbdaaa")
 			(effects
 				(font
