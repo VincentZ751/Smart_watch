@@ -434,7 +434,7 @@
         "uuid": "885604c5-a615-4a4a-a916-c5baf4041e40"
       }
     ],
-    "used_designators": "R1-2,R5-18,#FLG1-7,J1-3,D1,#PWR1-12,#PWR20,#PWR22-76,U1-9,Y1,LCD1,C1-16,SW4-7,TP1-2,JP1,TH1,Q1",
+    "used_designators": "R1-2,R5-25,#FLG1-7,J1-3,D1,D3-6,#PWR1-12,#PWR20,#PWR22-93,U1-10,Y1,LCD1,C1-17,SW4-7,TP1-3,JP1,TH1,Q1-5,M2-3,BZ1-2,CGQ1",
     "variants": []
   },
   "sheets": [
@@ -451,12 +451,12 @@
       ""
     ],
     [
-      "62b2665b-ba35-474d-8d08-ba13ba6d2e5e",
-      "IR_transmitter"
-    ],
-    [
       "c148caf8-3f31-4308-92fe-3836d72c9906",
       "LCD_Screen"
+    ],
+    [
+      "392accb4-65b1-4ec9-b016-20c1446c3534",
+      "Haptic & Buzzer & IR"
     ],
     [
       "de2eec56-8bfb-4e2c-af45-f3fe3bf94745",
