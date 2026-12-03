@@ -28,7 +28,24 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_to_pin|2222500|1016000|cb02c5a5-e617-4a5c-a788-2fb009159cc1|660005ca-cdf6-43a9-b37d-24aa2a8206d9|/abc55799-5433-4f0c-aa91-5ea0cca95951/de2eec56-8bfb-4e2c-af45-f3fe3bf94745|/abc55799-5433-4f0c-aa91-5ea0cca95951/de2eec56-8bfb-4e2c-af45-f3fe3bf94745|/abc55799-5433-4f0c-aa91-5ea0cca95951/de2eec56-8bfb-4e2c-af45-f3fe3bf94745",
+        ""
+      ],
+      [
+        "pin_to_pin|2222500|939800|fcbc688d-4f69-490f-99c3-a090794a854a|cb02c5a5-e617-4a5c-a788-2fb009159cc1|/abc55799-5433-4f0c-aa91-5ea0cca95951/de2eec56-8bfb-4e2c-af45-f3fe3bf94745|/abc55799-5433-4f0c-aa91-5ea0cca95951/de2eec56-8bfb-4e2c-af45-f3fe3bf94745|/abc55799-5433-4f0c-aa91-5ea0cca95951/de2eec56-8bfb-4e2c-af45-f3fe3bf94745",
+        ""
+      ],
+      [
+        "pin_to_pin|2222500|965200|1bc4a062-bd71-4391-8f23-5a91dabae860|d5fe8d3d-1887-4710-a370-c8da7d6f6afe|/abc55799-5433-4f0c-aa91-5ea0cca95951/de2eec56-8bfb-4e2c-af45-f3fe3bf94745|/abc55799-5433-4f0c-aa91-5ea0cca95951/de2eec56-8bfb-4e2c-af45-f3fe3bf94745|/abc55799-5433-4f0c-aa91-5ea0cca95951/de2eec56-8bfb-4e2c-af45-f3fe3bf94745",
+        ""
+      ],
+      [
+        "pin_to_pin|2222500|990600|d5fe8d3d-1887-4710-a370-c8da7d6f6afe|6e68d120-eca0-4309-9820-4b67f58f3a9e|/abc55799-5433-4f0c-aa91-5ea0cca95951/de2eec56-8bfb-4e2c-af45-f3fe3bf94745|/abc55799-5433-4f0c-aa91-5ea0cca95951/de2eec56-8bfb-4e2c-af45-f3fe3bf94745|/abc55799-5433-4f0c-aa91-5ea0cca95951/de2eec56-8bfb-4e2c-af45-f3fe3bf94745",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -429,7 +446,7 @@
         "uuid": "abc55799-5433-4f0c-aa91-5ea0cca95951"
       }
     ],
-    "used_designators": "R1-2,R5-25,#FLG1-7,J1-3,D1,D3-6,#PWR1-12,#PWR20,#PWR22-93,U1-10,Y1,LCD1,C1-17,SW4-7,TP1-3,JP1,TH1,Q1-5,M2-3,BZ1-2,CGQ1",
+    "used_designators": "R1-2,R5-25,#FLG1-7,J1-3,D1,D3-6,#PWR1-12,#PWR20,#PWR22-93,U1-10,Y1,LCD1,#PWRe1,C1-19,SW4-7,TP1-3,JP1,TH1,Q1-5,M2-3,BZ1-2,CGQ1",
     "variants": []
   },
   "sheets": [

@@ -3732,12 +3732,6 @@
 		(uuid "af22ca8e-ee1c-4779-8c2a-d73293c7c095")
 	)
 	(junction
-		(at 39.37 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bcddff89-f3d1-4e53-b0bd-992c9dcb2da9")
-	)
-	(junction
 		(at 81.28 172.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5470,7 +5464,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00134a78-f53c-4201-b421-398de502a3b1")
-		(property "Reference" "C?"
+		(property "Reference" "C19"
 			(at 198.12 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5481,7 +5475,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "15p C0G"
+		(property "Value" "15p 50V C0G"
 			(at 193.294 119.126 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5525,6 +5519,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C1548"
+			(at 196.85 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "158764cb-38ca-4208-87bc-7f9ee0ccc9bf")
 		)
@@ -5534,7 +5539,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "C?")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -5562,7 +5567,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u"
+		(property "Value" "22u 6.3V X5R"
 			(at 222.25 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5596,6 +5601,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 219.71 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C59461"
 			(at 219.71 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5686,6 +5702,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C561513"
+			(at 38.1 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "938b1b50-8a0f-4bc2-822e-10613cf9a17a")
 		)
@@ -5756,6 +5783,17 @@
 			)
 		)
 		(property "Description" "Single Pole Single Throw (SPST) switch"
+			(at 40.64 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C561513"
 			(at 40.64 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -6085,6 +6123,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25905"
+			(at 71.12 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4f055b80-f1ee-4017-b104-b7afa58fa2db")
 		)
@@ -6122,7 +6171,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "1u 25V X5R"
 			(at 215.9 98.806 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6156,6 +6205,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 217.17 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C52923"
 			(at 217.17 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -6248,6 +6308,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C26083"
+			(at 69.85 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "85dce5e7-fe8c-4c69-aaca-769fec6b9542")
 		)
@@ -6319,6 +6390,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 49.53 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
 			(at 49.53 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6513,7 +6595,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e8fb8eb-4a81-4c7b-a702-f97f312a04ee")
-		(property "Reference" "C?"
+		(property "Reference" "C18"
 			(at 198.12 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6524,7 +6606,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "15p C0G"
+		(property "Value" "15p 50V C0G"
 			(at 192.532 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6568,6 +6650,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C1548"
+			(at 196.85 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a41c784e-f1d3-4fa8-bf47-086005acd530")
 		)
@@ -6577,7 +6670,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "C?")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -6726,6 +6819,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C393939"
+			(at 39.37 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "B5"
 			(uuid "8c8c3f88-fbb7-4ecd-8ea0-5de5b6e719bd")
 		)
@@ -6842,6 +6946,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 46.99 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25741"
 			(at 46.99 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -7405,6 +7520,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C7519"
+			(at 69.85 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1f2562b8-0bfb-4ac8-a6ac-b204e4d92d1c")
 		)
@@ -7510,84 +7636,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 39.37 81.28 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "83e9d557-3335-431e-9347-897a568d7d2b")
-		(property "Reference" "#FLG04"
-			(at 41.275 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 40.64 79.248 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 39.37 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 39.37 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 39.37 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "91250e64-67cd-4a64-aaa5-5dbd25be2291")
-		)
-		(instances
-			(project "Smart_watch"
-				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#FLG04")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 81.28 177.8 0)
 		(unit 1)
@@ -7644,6 +7692,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 81.28 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25900"
 			(at 81.28 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -7811,6 +7870,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C561513"
+			(at 39.37 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "29dbf842-0d34-4857-a07b-26bb2eab6e73")
 		)
@@ -7880,6 +7950,17 @@
 			)
 		)
 		(property "Description" "Two pin crystal"
+			(at 204.47 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C32346"
 			(at 204.47 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -7994,7 +8075,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "abaefb86-30f6-4408-a4e2-14f38fcd2e63")
-		(property "Reference" "#PWRe"
+		(property "Reference" "#PWRe01"
 			(at 39.37 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -8055,7 +8136,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWRe")
+					(reference "#PWRe01")
 					(unit 1)
 				)
 			)
@@ -8117,6 +8198,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 69.85 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
 			(at 69.85 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -8198,6 +8290,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 48.26 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25741"
 			(at 48.26 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -8368,6 +8471,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25905"
+			(at 62.23 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d139538b-f141-4cae-a56b-4a595d9dbd13")
 		)
@@ -8482,7 +8596,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 16V X7R"
 			(at 232.156 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8516,6 +8630,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 229.87 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
 			(at 229.87 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -8597,6 +8722,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 213.36 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
 			(at 213.36 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -8834,6 +8970,17 @@
 		)
 		(property "Description" "RF Module, ESP32-C6 SoC, Wi-Fi 802.11b/g/n/ax, Bluetooth, BLE, Zigbee, Thread, 32-bit, 3.3V, SMD, onboard antenna"
 			(at 238.76 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5736265"
+			(at 238.76 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9536,6 +9683,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 90.17 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25900"
 			(at 90.17 177.8 0)
 			(hide yes)
 			(show_name no)

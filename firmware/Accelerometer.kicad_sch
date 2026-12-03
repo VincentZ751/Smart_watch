@@ -1274,7 +1274,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 10V X5R"
 			(at 251.46 125.476 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1308,6 +1308,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 254 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C19702"
 			(at 254 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -1499,7 +1510,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 16V X7R"
 			(at 232.41 125.476 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1533,6 +1544,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 234.95 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
 			(at 234.95 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -1660,7 +1682,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 16V X7R"
 			(at 261.62 125.476 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1694,6 +1716,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 264.16 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
 			(at 264.16 124.46 0)
 			(hide yes)
 			(show_name no)

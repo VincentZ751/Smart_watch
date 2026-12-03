@@ -2624,12 +2624,6 @@
 		(uuid "aadad37e-80f6-43b2-bdeb-aa8836d612f8")
 	)
 	(junction
-		(at 111.76 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ba775111-354b-49cd-bbbd-44d74512e6ad")
-	)
-	(junction
 		(at 220.98 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3471,6 +3465,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25890"
+			(at 124.46 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "916acf2c-7767-4ff7-8e45-debce2c3531c")
 		)
@@ -3698,6 +3703,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 119.38 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C177225"
 			(at 119.38 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -4277,85 +4293,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 111.76 165.1 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "43354f32-ef0b-4d84-9f0c-2c0a01c7b8a5")
-		(property "Reference" "#FLG06"
-			(at 109.855 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 107.95 165.0999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 111.76 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 111.76 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9e9c9615-7640-4054-b047-407e60f045b9")
-		)
-		(instances
-			(project "Smart_watch"
-				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951/de2eec56-8bfb-4e2c-af45-f3fe3bf94745"
-					(reference "#FLG06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 208.28 104.14 0)
 		(mirror y)
@@ -4378,7 +4315,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 16V X7R"
 			(at 205.74 105.156 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4412,6 +4349,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 208.28 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
 			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4662,6 +4610,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C531304"
+			(at 165.1 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "323a1536-3478-4d91-9680-00f6233d8c5b")
 		)
@@ -4779,7 +4738,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 16V X7R"
 			(at 252.73 133.096 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4813,6 +4772,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 255.27 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
 			(at 255.27 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -4940,7 +4910,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 10V X5R"
 			(at 242.57 133.096 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4974,6 +4944,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 245.11 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C19702"
 			(at 245.11 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -5141,6 +5122,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C86534"
+			(at 228.6 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "168532d8-1102-44e0-9c6a-219ee0989c42")
 		)
@@ -5266,7 +5258,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4u7"
+		(property "Value" "4u7 16V X5R"
 			(at 179.07 106.426 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5300,6 +5292,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 176.53 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C19666"
 			(at 176.53 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -5391,6 +5394,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25741"
+			(at 182.88 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6ecac86a-d6c6-4779-9e99-7e7ea57e4623")
 		)
@@ -5463,6 +5477,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 132.08 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25908"
 			(at 132.08 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5589,7 +5614,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1u 25V"
+		(property "Value" "1u 50V X5R"
 			(at 153.67 93.726 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5623,6 +5648,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 151.13 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C15849"
 			(at 151.13 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6320,6 +6356,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C15464"
+			(at 144.78 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "17"
 			(uuid "28c83569-779e-4591-bb16-2e564aa929cf")
 		)
@@ -6640,7 +6687,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10u 10V X5R"
 			(at 208.28 133.096 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6674,6 +6721,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 210.82 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C19702"
 			(at 210.82 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -6721,7 +6779,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4u7"
+		(property "Value" "4u7 16V X5R"
 			(at 175.26 119.126 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6755,6 +6813,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 172.72 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C19666"
 			(at 172.72 118.11 0)
 			(hide yes)
 			(show_name no)

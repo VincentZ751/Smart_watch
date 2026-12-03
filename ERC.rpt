@@ -1,0 +1,108 @@
+ERC report (2026-12-02T20:24:10, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /Accelerometer/
+[pin_to_pin]: Pins of type Unspecified and Bidirectional are connected
+    ; warning
+    @(7500 mils, 5350 mils): Symbol U9 Pin 1 [SCL/SPC, Unspecified, Line]
+    @(8800 mils, 4650 mils): Symbol U2 Pin 16 [IO7, Bidirectional, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(7500 mils, 5450 mils): Symbol U9 Pin 2 [CS, Unspecified, Line]
+    @(6850 mils, 5300 mils): Symbol #PWR062 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(7500 mils, 5550 mils): Symbol U9 Pin 3 [SDO/SA0, Unspecified, Line]
+    @(7300 mils, 5550 mils): Symbol #PWR063 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Bidirectional are connected
+    ; warning
+    @(7500 mils, 5650 mils): Symbol U9 Pin 4 [SDA/SDI/SDO, Unspecified, Line]
+    @(8800 mils, 4550 mils): Symbol U2 Pin 15 [IO6, Bidirectional, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(7500 mils, 5750 mils): Symbol U9 Pin 7 [RES, Unspecified, Line]
+    @(7300 mils, 5750 mils): Symbol #PWR064 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Bidirectional are connected
+    ; warning
+    @(8900 mils, 5350 mils): Symbol U9 Pin 12 [INT1, Unspecified, Line]
+    @(8800 mils, 4250 mils): Symbol U2 Pin 6 [IO3, Bidirectional, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(8900 mils, 5550 mils): Symbol U9 Pin 10 [VDDIO, Unspecified, Line]
+    @(9250 mils, 4750 mils): Symbol C12 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(8900 mils, 5650 mils): Symbol U9 Pin 9 [VDD, Unspecified, Line]
+    @(8900 mils, 5550 mils): Symbol U9 Pin 10 [VDDIO, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(8900 mils, 5750 mils): Symbol U9 Pin 8 [GND, Unspecified, Line]
+    @(8950 mils, 5900 mils): Symbol #PWR061 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(8900 mils, 5850 mils): Symbol U9 Pin 6 [GND, Unspecified, Line]
+    @(8950 mils, 5900 mils): Symbol #PWR061 Pin 1 [Power input, Line]
+
+***** Sheet /
+
+***** Sheet /LCD_Screen/
+
+***** Sheet /Haptic & Buzzer & IR/
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(10050 mils, 5250 mils): Symbol M2 Pin 2 [2, Unspecified, Line]
+    @(10250 mils, 5000 mils): Symbol #PWR082 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(10050 mils, 5350 mils): Symbol M2 Pin 1 [1, Unspecified, Line]
+    @(10250 mils, 5600 mils): Symbol Q3 Pin 3 [D, Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(10250 mils, 2750 mils): Symbol U10 Pin 2 [A, Unspecified, Line]
+    @(10250 mils, 2700 mils): Symbol R23 Pin 2 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(10250 mils, 3150 mils): Symbol U10 Pin 1 [K, Unspecified, Line]
+    @(10250 mils, 3250 mils): Symbol Q5 Pin 3 [D, Passive, Line]
+
+***** Sheet /Power/
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(8750 mils, 3700 mils): Symbol U8 Pin 1 [CTG, Unspecified, Line]
+    @(8750 mils, 4000 mils): Symbol U8 Pin 4 [GND, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(8750 mils, 3800 mils): Symbol U8 Pin 2 [CELL, Unspecified, Line]
+    @(8750 mils, 3900 mils): Symbol U8 Pin 3 [VDD, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Passive are connected
+    ; warning
+    @(8750 mils, 3900 mils): Symbol U8 Pin 3 [VDD, Unspecified, Line]
+    @(8200 mils, 3950 mils): Symbol C10 Pin 1 [Passive, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(8750 mils, 4000 mils): Symbol U8 Pin 4 [GND, Unspecified, Line]
+    @(8400 mils, 4050 mils): Symbol #PWR060 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(9750 mils, 3600 mils): Symbol U8 Pin 9 [EP, Unspecified, Line]
+    @(10050 mils, 3600 mils): Symbol #PWR059 Pin 1 [Power input, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(9750 mils, 3700 mils): Symbol U8 Pin 8 [SDA, Unspecified, Line]
+    @(7500 mils, 5650 mils): Symbol U9 Pin 4 [SDA/SDI/SDO, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Unspecified are connected
+    ; warning
+    @(9750 mils, 3800 mils): Symbol U8 Pin 7 [SCL, Unspecified, Line]
+    @(7500 mils, 5350 mils): Symbol U9 Pin 1 [SCL/SPC, Unspecified, Line]
+[pin_to_pin]: Pins of type Unspecified and Power input are connected
+    ; warning
+    @(9750 mils, 3900 mils): Symbol U8 Pin 6 [QSTRT, Unspecified, Line]
+    @(9900 mils, 3950 mils): Symbol #PWR058 Pin 1 [Power input, Line]
+
+ ** ERC messages: 22  Errors 0  Warnings 22
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
