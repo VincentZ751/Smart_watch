@@ -427,21 +427,12 @@
         "filename": "Smart_watch.kicad_sch",
         "name": "",
         "uuid": "abc55799-5433-4f0c-aa91-5ea0cca95951"
-      },
-      {
-        "filename": "breakout_boards.kicad_sch",
-        "name": "Breakout_boards",
-        "uuid": "885604c5-a615-4a4a-a916-c5baf4041e40"
       }
     ],
     "used_designators": "R1-2,R5-25,#FLG1-7,J1-3,D1,D3-6,#PWR1-12,#PWR20,#PWR22-93,U1-10,Y1,LCD1,C1-17,SW4-7,TP1-3,JP1,TH1,Q1-5,M2-3,BZ1-2,CGQ1",
     "variants": []
   },
   "sheets": [
-    [
-      "885604c5-a615-4a4a-a916-c5baf4041e40",
-      "Breakout_boards"
-    ],
     [
       "3ab86441-ffbd-4d5f-bb0f-5fff2632219e",
       "Accelerometer"
