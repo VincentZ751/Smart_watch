@@ -5464,7 +5464,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00134a78-f53c-4201-b421-398de502a3b1")
-		(property "Reference" "C19"
+		(property "Reference" "C5"
 			(at 198.12 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5486,7 +5486,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-C6-MINI-1"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 193.04 116.5352 0)
 			(hide yes)
 			(show_name no)
@@ -5539,7 +5539,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "C19")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -5556,7 +5556,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "01e81da8-d6c4-4e87-b4cd-d5ac9b99dd2a")
-		(property "Reference" "C2"
+		(property "Reference" "C7"
 			(at 222.25 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5578,7 +5578,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-C6-MINI-1"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 220.6752 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -5631,7 +5631,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "C2")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -5649,7 +5649,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "035fac4c-667f-43ef-9ca7-40a90a9f9903")
-		(property "Reference" "SW5"
+		(property "Reference" "SW1"
 			(at 38.1 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5669,7 +5669,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_CK_KMS2xxGP"
+		(property "Footprint" "watch_footprints:Button_XKB_TS-1186E"
 			(at 38.1 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -5722,7 +5722,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "SW5")
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -5740,7 +5740,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "05a77246-3a35-4247-98f2-9967ad9eff44")
-		(property "Reference" "SW7"
+		(property "Reference" "SW3"
 			(at 40.64 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5760,7 +5760,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_CK_KMS2xxGP"
+		(property "Footprint" "watch_footprints:Button_XKB_TS-1186E"
 			(at 40.64 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -5813,7 +5813,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "SW7")
+					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -5831,7 +5831,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "060df298-253a-4066-9cfb-b9208400ac4f")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR023"
 			(at 90.17 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -5892,7 +5892,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR036")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -5910,7 +5910,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0a2f1980-04ef-4d56-8ff9-0dc5a5d287bc")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR024"
 			(at 191.77 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5971,7 +5971,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR034")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -5989,7 +5989,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2442e7f3-f70c-4a78-9618-bd80e38d7adc")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR011"
 			(at 31.75 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -6050,7 +6050,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR028")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -6068,7 +6068,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "29aa967a-5f22-4920-964c-7fc16ffe60df")
-		(property "Reference" "R2"
+		(property "Reference" "R7"
 			(at 73.66 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6090,7 +6090,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 69.342 41.91 90)
 			(hide yes)
 			(show_name no)
@@ -6143,7 +6143,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "R2")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -6160,7 +6160,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29b765a6-cc2a-43d0-b685-c8cef8589d8a")
-		(property "Reference" "C3"
+		(property "Reference" "C6"
 			(at 215.9 96.774 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6172,7 +6172,7 @@
 			)
 		)
 		(property "Value" "1u 25V X5R"
-			(at 215.9 98.806 90)
+			(at 214.884 99.314 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6182,7 +6182,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-C6-MINI-1"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 220.98 96.8248 0)
 			(hide yes)
 			(show_name no)
@@ -6235,7 +6235,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "C3")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -6253,7 +6253,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2c87a1cf-1fec-405a-9284-760c95b14a67")
-		(property "Reference" "R9"
+		(property "Reference" "R5"
 			(at 72.39 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6275,7 +6275,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 68.072 80.01 90)
 			(hide yes)
 			(show_name no)
@@ -6328,7 +6328,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "R9")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -6345,7 +6345,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e0b9053-91b3-48c0-bd35-49899afe609f")
-		(property "Reference" "R8"
+		(property "Reference" "R3"
 			(at 51.308 170.688 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6367,7 +6367,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 47.752 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -6420,7 +6420,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "R8")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -6438,7 +6438,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "325e1a3a-9728-43ee-827a-65f9c7ae3b53")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR020"
 			(at 80.01 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6499,7 +6499,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR01")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -6517,7 +6517,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "37f831ad-52aa-404e-aa72-07e7e1dc6750")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR027"
 			(at 219.71 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -6578,7 +6578,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR022")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -6595,7 +6595,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e8fb8eb-4a81-4c7b-a702-f97f312a04ee")
-		(property "Reference" "C18"
+		(property "Reference" "C4"
 			(at 198.12 109.22 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6617,7 +6617,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-C6-MINI-1"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 193.04 108.9152 0)
 			(hide yes)
 			(show_name no)
@@ -6670,7 +6670,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "C18")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -6688,7 +6688,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4399db8d-5951-4a42-821c-59a8f3991e61")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR09"
 			(at 30.48 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -6749,7 +6749,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR026")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -6786,7 +6786,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 43.18 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6819,7 +6819,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C393939"
+		(property "LCSC Part" "C165948"
 			(at 39.37 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6901,7 +6901,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c0e9333-a961-410f-99c6-5f4a642d6801")
-		(property "Reference" "R6"
+		(property "Reference" "R1"
 			(at 49.022 122.682 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6923,7 +6923,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 45.212 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -6976,7 +6976,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "R6")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -7015,7 +7015,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 95.25 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -7071,7 +7071,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5eeec7c9-58fa-42dd-876b-e837885108b9")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR015"
 			(at 49.53 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -7131,7 +7131,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR031")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -7149,7 +7149,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "64330bb0-6c2f-4345-bb92-e7cf6f5beaef")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR025"
 			(at 205.74 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -7210,7 +7210,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR035")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -7227,7 +7227,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6836efd1-1ca9-4d04-be4e-848762c0f972")
-		(property "Reference" "TP3"
+		(property "Reference" "TP1"
 			(at 83.82 139.446 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7249,7 +7249,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 87.63 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -7288,7 +7288,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "TP3")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -7306,7 +7306,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6d9df8ab-2129-4fb6-9652-9ee86caa4ff6")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR018"
 			(at 69.85 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7367,7 +7367,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR04")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -7462,7 +7462,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "761f899d-be88-49b8-ad3d-dd312bbed62b")
-		(property "Reference" "U5"
+		(property "Reference" "U2"
 			(at 70.866 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7552,7 +7552,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "U5")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -7569,7 +7569,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "77ee4647-0f75-4e95-b129-6fffacaea6cf")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR013"
 			(at 46.99 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -7629,7 +7629,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR027")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -7647,7 +7647,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d51c7f8-ac21-4e49-a5c4-65989eaec16f")
-		(property "Reference" "R14"
+		(property "Reference" "R8"
 			(at 83.82 176.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7669,7 +7669,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 79.502 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -7722,7 +7722,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "R14")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -7739,7 +7739,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a1eee16e-638b-4ef6-b3a4-e81933e0a73d")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR021"
 			(at 81.28 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -7799,7 +7799,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR056")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -7817,7 +7817,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a336f43d-8108-4a4a-b655-e29ffcde6d68")
-		(property "Reference" "SW6"
+		(property "Reference" "SW2"
 			(at 39.37 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7837,7 +7837,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_CK_KMS2xxGP"
+		(property "Footprint" "watch_footprints:Button_XKB_TS-1186E"
 			(at 39.37 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -7890,7 +7890,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "SW6")
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -7997,7 +7997,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9d6c91a-1aee-4a07-af18-7457ceabd9d5")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR028"
 			(at 238.76 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8057,7 +8057,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR024")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -8153,7 +8153,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "abc37d2d-0c98-432e-86f7-fdc3e8ad7612")
-		(property "Reference" "R10"
+		(property "Reference" "R6"
 			(at 71.12 89.154 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8175,7 +8175,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 68.072 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -8228,7 +8228,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "R10")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -8245,7 +8245,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af56d129-1311-4967-bdee-c016309ff4f6")
-		(property "Reference" "R7"
+		(property "Reference" "R2"
 			(at 50.292 147.066 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8267,7 +8267,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 46.482 148.59 90)
 			(hide yes)
 			(show_name no)
@@ -8320,7 +8320,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "R7")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -8337,7 +8337,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af62c4f0-8b67-4531-8996-4473a4baab52")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR022"
 			(at 82.55 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8398,7 +8398,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR077")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -8416,7 +8416,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b173c179-02f6-4059-9e9f-e20f3af8a820")
-		(property "Reference" "R1"
+		(property "Reference" "R4"
 			(at 64.77 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8438,7 +8438,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 60.452 41.91 90)
 			(hide yes)
 			(show_name no)
@@ -8491,7 +8491,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "R1")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -8508,7 +8508,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b453a82d-04c0-4051-bcb5-18c1f6a76b52")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR019"
 			(at 69.85 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -8568,7 +8568,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR033")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -8585,7 +8585,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb8f0f19-4821-4f93-9421-ad01602a7927")
-		(property "Reference" "C1"
+		(property "Reference" "C8"
 			(at 232.918 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8607,7 +8607,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-C6-MINI-1"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 230.8352 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8660,7 +8660,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "C1")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -8677,7 +8677,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1936e79-445c-4f95-bafb-b46c44465038")
-		(property "Reference" "R5"
+		(property "Reference" "R10"
 			(at 214.63 90.424 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8699,7 +8699,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 211.582 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -8752,7 +8752,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "R5")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -8769,7 +8769,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c52cd7ee-c40c-4ae8-b129-1cc62ecbc4bf")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR014"
 			(at 48.26 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -8829,7 +8829,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR029")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -8846,7 +8846,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cd651513-66b0-4743-b7de-0d2373c0ab64")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR017"
 			(at 69.85 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -8906,7 +8906,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR037")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -8924,7 +8924,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d12bca5a-6978-4081-b573-7af2604c3e04")
-		(property "Reference" "U2"
+		(property "Reference" "U3"
 			(at 240.9033 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9152,7 +9152,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "U2")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -9169,7 +9169,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d1e98d5a-6061-465e-8666-75bc090b903c")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR026"
 			(at 213.36 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -9229,7 +9229,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR025")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -9247,7 +9247,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d2a9f7ff-f4ef-47a7-b13a-879b0cd83cf4")
-		(property "Reference" "TP1"
+		(property "Reference" "TP3"
 			(at 208.788 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9267,7 +9267,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 212.09 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -9306,7 +9306,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "TP1")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -9323,7 +9323,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3abbd5b-2b79-443f-a26c-be10a989fbe2")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR016"
 			(at 57.15 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -9383,7 +9383,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR032")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -9401,7 +9401,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ddaf0896-7735-44bd-b24a-d6ac522b7c98")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR010"
 			(at 31.75 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -9462,7 +9462,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR03")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -9480,7 +9480,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dfc8fa6a-f8a7-42ae-ae1f-859d7d6f0c10")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR029"
 			(at 238.76 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -9541,7 +9541,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR020")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -9559,7 +9559,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e9959863-15cc-49ed-bdbc-78bafca479b4")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR012"
 			(at 33.02 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -9620,7 +9620,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "#PWR030")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -9638,7 +9638,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ee87db20-7657-4764-8808-b8fdbb54c231")
-		(property "Reference" "R15"
+		(property "Reference" "R9"
 			(at 92.71 176.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9660,7 +9660,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.7x3.7mm"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 88.392 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -9713,7 +9713,7 @@
 		(instances
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951"
-					(reference "R15")
+					(reference "R9")
 					(unit 1)
 				)
 			)
