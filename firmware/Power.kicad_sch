@@ -3710,7 +3710,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "196453c6-4799-4e30-aa28-cfed37aa4ed0")
 		(property "Reference" "JP1"
@@ -4436,7 +4436,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "4e7d65e0-dac2-4dfc-bd9f-6e6bb8669208")
 		(property "Reference" "TH1"
@@ -4698,9 +4698,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "5a67adda-dbd3-4c8c-bcd0-eb891a1e1a92")
 		(property "Reference" "TP4"
@@ -6100,9 +6100,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "b3bf1dbf-5eb0-4a4f-bdaa-59e6063080bd")
 		(property "Reference" "TP5"
