@@ -1545,23 +1545,13 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 121.92) (xy 232.41 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "768a36fb-1df7-4dff-845b-d500aee3e0f1")
-	)
-	(wire
-		(pts
 			(xy 238.76 101.6) (xy 238.76 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7ddb8ebf-dfa0-4021-954f-fd8ca41d548d")
+		(uuid "6632c7f4-36e3-463e-90f8-689c1fa846b0")
 	)
 	(wire
 		(pts
@@ -1572,6 +1562,16 @@
 			(type default)
 		)
 		(uuid "836239ab-86a1-4aa5-87bc-6f1cca96da41")
+	)
+	(wire
+		(pts
+			(xy 232.41 82.55) (xy 232.41 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95bccff7-4b5d-4134-9eef-f3a362ab6490")
 	)
 	(wire
 		(pts
@@ -2466,7 +2466,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 232.41 123.19 0)
+		(at 232.41 82.55 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2477,7 +2477,7 @@
 		(fields_autoplaced yes)
 		(uuid "4cb85376-a521-4c1f-acc7-fc325dd0a971")
 		(property "Reference" "#PWR030"
-			(at 232.41 129.54 0)
+			(at 232.41 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2488,7 +2488,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 232.41 128.27 0)
+			(at 232.41 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2499,7 +2499,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 232.41 123.19 0)
+			(at 232.41 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2510,7 +2510,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 123.19 0)
+			(at 232.41 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2521,7 +2521,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 232.41 123.19 0)
+			(at 232.41 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2795,8 +2795,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic_MountingPin:Conn_01x12_MountingPin")
-		(at 232.41 101.6 0)
-		(mirror y)
+		(at 232.41 104.14 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2804,10 +2803,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a789b4dc-9eda-4370-882e-d79906205655")
 		(property "Reference" "J2"
-			(at 232.41 82.55 0)
+			(at 235.712 82.042 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2816,8 +2814,8 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x12_MountingPin"
-			(at 232.41 85.09 0)
+		(property "Value" "LCD_conn"
+			(at 238.252 84.582 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2827,7 +2825,7 @@
 			)
 		)
 		(property "Footprint" "easyeda2kicad:FFC-SMD_12P-P0.50_FH34SRJ-12S-0.5SH"
-			(at 232.41 101.6 0)
+			(at 232.41 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2838,7 +2836,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 101.6 0)
+			(at 232.41 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2849,7 +2847,7 @@
 			)
 		)
 		(property "Description" "Generic connectable mounting pin connector, single row, 01x12, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 232.41 101.6 0)
+			(at 232.41 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2860,7 +2858,7 @@
 			)
 		)
 		(property "LCSC Part" "C424659"
-			(at 232.41 101.6 0)
+			(at 232.41 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
