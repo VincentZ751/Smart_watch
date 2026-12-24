@@ -2452,8 +2452,8 @@
 		(uuid "41310271-b9bd-4f3a-84e4-7eedff9923d8")
 	)
 	(rectangle
-		(start 74.93 95.25)
-		(end 101.6 125.73)
+		(start 142.24 149.86)
+		(end 168.91 177.8)
 		(stroke
 			(width 0)
 			(type default)
@@ -2533,6 +2533,18 @@
 			)
 		)
 		(uuid "7b049838-a60a-480c-a7b9-aa65cf4a2d1c")
+	)
+	(text "Spare TH"
+		(exclude_from_sim no)
+		(at 154.94 153.162 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "b63e2bf7-c224-4932-849a-6aae9ff277d5")
 	)
 	(text "Power Mux"
 		(exclude_from_sim no)
@@ -2625,8 +2637,16 @@
 		(uuid "ed12a792-b7d1-4086-9c96-b417afa2ba5b")
 	)
 	(no_connect
+		(at 154.94 167.64)
+		(uuid "054e8e51-c4fc-4490-853d-3866da6dc45c")
+	)
+	(no_connect
 		(at 247.65 101.6)
 		(uuid "24304e32-1b34-47d5-accf-3cc1dec26015")
+	)
+	(no_connect
+		(at 154.94 160.02)
+		(uuid "7b3d733b-617d-4371-ad45-ef6659dc1bcc")
 	)
 	(no_connect
 		(at 157.48 132.08)
@@ -5955,6 +5975,99 @@
 			(project "Smart_watch"
 				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951/de2eec56-8bfb-4e2c-af45-f3fe3bf94745"
 					(reference "#PWR075")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Thermistor_NTC")
+		(at 154.94 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ad4a9c71-934f-4794-ba70-5432b1490d98")
+		(property "Reference" "TH2"
+			(at 157.48 162.8774 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 157.48 165.4174 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 154.94 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Temperature dependent resistor, negative temperature coefficient"
+			(at 154.94 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C531304"
+			(at 154.94 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cb9abe3d-696d-4bdc-a845-8c7b86f806a6")
+		)
+		(pin "1"
+			(uuid "295c248e-e8f0-4104-acb4-2751b349ec04")
+		)
+		(instances
+			(project "Smart_watch"
+				(path "/abc55799-5433-4f0c-aa91-5ea0cca95951/de2eec56-8bfb-4e2c-af45-f3fe3bf94745"
+					(reference "TH2")
 					(unit 1)
 				)
 			)

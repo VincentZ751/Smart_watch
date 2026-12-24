@@ -1275,7 +1275,7 @@
 			)
 		)
 		(property "Value" "10u 10V X5R"
-			(at 251.46 125.476 0)
+			(at 259.842 131.064 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1683,7 +1683,7 @@
 			)
 		)
 		(property "Value" "100n 16V X7R"
-			(at 261.62 125.476 0)
+			(at 270.256 119.126 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
