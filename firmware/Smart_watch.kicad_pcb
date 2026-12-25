@@ -7766,7 +7766,7 @@
 				)
 			)
 		)
-		(property "Value" "YX-SMD5030"
+		(property "Value" "MLT-5030"
 			(at 0 -5.25 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7804,7 +7804,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C781884"
+		(property "LCSC Part" "C95297"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11405,6 +11405,14 @@
 		(path "/de2eec56-8bfb-4e2c-af45-f3fe3bf94745/d0b88d62-bf4f-4e9b-b80d-48b5287a4639")
 		(sheetname "/Power/")
 		(sheetfile "Power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "15" "4" "14" "6" "5" "12" "16" "13" "8" "17" "10" "11" "2" "3"
+					"1" "7" "9"
+				)
+			)
+		)
 		(zone_connect 2)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
